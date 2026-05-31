@@ -1,0 +1,4 @@
+typer
+textual
+pytest
+rich
